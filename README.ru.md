@@ -25,7 +25,6 @@
 | Файл | Назначение |
 |---|---|
 | [**ToCut-Portable-x64.zip**](https://github.com/AvaToch/ToCut/releases/latest/download/ToCut-Portable-x64.zip) | Начните с архива. Внутри программа, библиотеки и утилиты FFmpeg. |
-| [ToCut.exe](https://github.com/AvaToch/ToCut/releases/latest/download/ToCut.exe) | Только файл запуска. Нужны DLL, JSON и папка tools из архива той же версии. |
 | [SHA256SUMS.txt](https://github.com/AvaToch/ToCut/releases/latest/download/SHA256SUMS.txt) | Контрольные суммы обоих файлов. |
 
 ### Проверка SHA-256
