@@ -44,7 +44,7 @@ Compare all 64 characters with the ZIP entry, ignoring letter case. After extrac
 1. Use Windows 11 x64 and an NVIDIA GPU with NVENC. Install an up-to-date NVIDIA driver and [.NET 10 Desktop Runtime for Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/10).
 2. Extract the entire ZIP into a writable folder. Keep the files together.
 3. Run `ToCut.exe`. The first run starts a 30-second replay buffer with desktop and system audio capture. The microphone is off.
-4. Open **Настройки > Откат** and choose a writable destination before playing. The default uses drive D. If capture did not start, choose an existing drive and save. The interface is in Russian.
+4. By default, clips are saved to `%USERPROFILE%\Videos\ToCut`. To choose another folder, open **Settings > Replay** (`Настройки > Откат`) and save. The interface is in Russian, so the original labels are shown in brackets.
 
 ## 03 / Quick Start & User Guide
 
@@ -57,19 +57,19 @@ Compare all 64 characters with the ZIP entry, ignoring letter case. After extrac
 
 ### Choose a video preset
 
-1. Open **Настройки > Видео**. Select **Для откатов** for 1080p AV1 at 60 FPS with automatic bitrate. Use H.264 if your GPU lacks AV1 encoding.
-2. For 1440p HEVC, choose **Игровой**. Click it again to switch between 60 and 120 FPS. For editing, **Для монтажа** uses H.264 at source resolution and 60 FPS.
-3. Select system and microphone devices under **Аудио** and remap shortcuts under **Клавиши**. Click **Сохранить**. Saving restarts the buffer.
-4. Wait for the pulsing green indicator and **Откат активен**. Play for a few seconds, then press `Ctrl+Shift+F10`.
+1. Open **Settings > Video** (`Настройки > Видео`). Select **For replays** (`Для откатов`) for 1080p AV1 at 60 FPS with automatic bitrate. Use H.264 if your GPU lacks AV1 encoding.
+2. For 1440p HEVC, choose **Gaming** (`Игровой`). Click it again to switch between 60 and 120 FPS. For editing, **For editing** (`Для монтажа`) uses H.264 at source resolution and 60 FPS.
+3. Select system and microphone devices under **Audio** (`Аудио`) and remap shortcuts under **Hotkeys** (`Клавиши`). Click **Save** (`Сохранить`). Saving restarts the buffer.
+4. Wait for the pulsing green indicator and **Replay active** (`Откат активен`). Play for a few seconds, then press `Ctrl+Shift+F10`.
 
 ### Find and play your clip
 
 1. ToCut adds up foreground time per application over the saved interval. If you played for 25 seconds and switched to chat for 5, the game gets the clip. Screenshots use the current application.
-2. Open **Галерея** and click a thumbnail. Drag the timeline, press Space to pause or resume and adjust volume with the slider. Left and Right skip five seconds.
-3. Click **Показать в папке** to locate the file or press Esc to return.
+2. Open **Gallery** (`Галерея`) and click a thumbnail. Drag the timeline, press Space to pause or resume and adjust volume with the slider. Left and Right skip five seconds.
+3. Click **Show in folder** (`Показать в папке`) to locate the file or press Esc to return.
 
 ## 04 / Capture & privacy
 
-Hiding the panel keeps capture running. Quit through the tray with **Выход**. With desktop capture disabled, switching windows resets the replay buffer. System audio can still include other apps. Use borderless mode if a game blocks overlays.
+Hiding the panel keeps capture running. Quit through the tray with **Exit** (`Выход`). With desktop capture disabled, switching windows resets the replay buffer. System audio can still include other apps. Use borderless mode if a game blocks overlays.
 
 [License](./LICENSE) · [FFmpeg](https://www.gyan.dev/ffmpeg/builds/) · [NAudio](https://github.com/naudio/NAudio)
