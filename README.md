@@ -25,7 +25,6 @@ This repository publishes documentation and ready-to-use builds. ToCut source co
 | File | When to use it |
 |---|---|
 | [**ToCut-Portable-x64.zip**](https://github.com/AvaToch/ToCut/releases/latest/download/ToCut-Portable-x64.zip) | Start here. Includes the launcher, app libraries and FFmpeg tools. |
-| [ToCut.exe](https://github.com/AvaToch/ToCut/releases/latest/download/ToCut.exe) | Launcher only. Requires the matching DLLs, JSON files and tools from the ZIP. |
 | [SHA256SUMS.txt](https://github.com/AvaToch/ToCut/releases/latest/download/SHA256SUMS.txt) | SHA-256 hashes for both downloads. |
 
 ### Verify your download
