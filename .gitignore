@@ -1,0 +1,16 @@
+.env
+.env.*
+config.json
+settings.json
+*.key
+*.pem
+*.pfx
+*.p12
+*.zip
+*.exe
+*.dll
+*.pdb
+*.cs
+*.xaml
+*.csproj
+*.ps1
