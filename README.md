@@ -2,7 +2,9 @@
 
 **English** | [Русский](./README.ru.md)
 
-# ToCut
+<img src="./assets/hero.svg" width="900" alt="ToCut - Instant Replay and Screen Capture for Windows 11">
+
+<br>
 
 [**Download portable ZIP**](https://github.com/AvaToch/ToCut/releases/latest/download/ToCut-Portable-x64.zip) · [**Latest release**](https://github.com/AvaToch/ToCut/releases/latest) · [**Report a bug**](https://github.com/AvaToch/ToCut/issues)
 
@@ -11,6 +13,8 @@
 </div>
 
 ---
+
+# ToCut
 
 Save the last few seconds of a game after the moment happens. ToCut also records full sessions, takes PNG screenshots and plays clips in a floating overlay.
 

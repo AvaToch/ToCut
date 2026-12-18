@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900"
+     height="220"
+     viewBox="0 0 900 220"
+     role="img"
+     aria-labelledby="title description">
+
+    <title id="title">ToCut</title>
+
+    <desc id="description">A floating capture dock and a 30-second NVENC replay timeline under drifting constellations.</desc>
+
+    <defs>
+
+        <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#121215"/>
+            <stop offset="55%" stop-color="#09090b"/>
+            <stop offset="100%" stop-color="#151518"/>
+        </linearGradient>
+
+        <radialGradient id="light">
+            <stop offset="0%" stop-color="#f4f4f5" stop-opacity=".075"/>
+            <stop offset="100%" stop-color="#f4f4f5" stop-opacity="0"/>
+        </radialGradient>
+
+        <linearGradient id="edge">
+            <stop offset="0%" stop-color="#27272a"/>
+            <stop offset="50%" stop-color="#71717a"/>
+            <stop offset="100%" stop-color="#27272a"/>
+        </linearGradient>
+
+        <linearGradient id="wave">
+            <stop offset="0%" stop-color="#52525b"/>
+            <stop offset="50%" stop-color="#f4f4f5"/>
+            <stop offset="100%" stop-color="#52525b"/>
+        </linearGradient>
+
+        <pattern id="grid"
+                 width="28"
+                 height="28"
+                 patternUnits="userSpaceOnUse">
+            <path d="M28 0H0V28"
+                  fill="none"
+                  stroke="#a1a1aa"
+                  stroke-opacity=".055"/>
+        </pattern>
+
+        <clipPath id="frame">
+            <rect x="1" y="1" width="898" height="218" rx="24"/>
+        </clipPath>
+
+        <style>
+            .sans {
+                font-family: "Segoe UI", Arial, sans-serif;
+            }
+
+            .mono {
+                font-family: Consolas, "Courier New", monospace;
+            }
+
+            .stars {
+                animation: drift 14s ease-in-out infinite alternate;
+            }
+
+            .stars-alt {
+                animation: driftAlt 17s ease-in-out infinite alternate;
+            }
+
+            .twinkle {
+                animation: twinkle 3.5s ease-in-out infinite;
+            }
+
+            .twinkle-alt {
+                animation: twinkle 5s ease-in-out infinite reverse;
+            }
+
+            .dock { animation: float 5s ease-in-out infinite alternate; }
+            .seek { animation: replay 6s ease-in-out infinite; }
+            .live { animation: twinkle 2s ease-in-out infinite; }
+
+            @keyframes drift {
+                from { transform: translate(0, 0); }
+                to { transform: translate(12px, -7px); }
+            }
+
+            @keyframes driftAlt {
+                from { transform: translate(0, 0); }
+                to { transform: translate(-9px, 8px); }
+            }
+
+            @keyframes twinkle {
+                0%, 100% { opacity: .25; }
+                50% { opacity: 1; }
+            }
+
+            @keyframes float {
+                from { transform: translateY(2px); }
+                to { transform: translateY(-3px); }
+            }
+
+            @keyframes replay {
+                0%, 15%, 100% { transform: translateX(0); }
+                31%, 38% { transform: translateX(-201px); }
+                90% { transform: translateX(0); }
+            }
+
+            @media (prefers-reduced-motion: reduce) {
+                * { animation: none !important; }
+            }
+        </style>
+
+    </defs>
+
+    <g clip-path="url(#frame)">
+
+        <rect width="900" height="220" fill="url(#background)"/>
+        <rect width="900" height="220" fill="url(#grid)"/>
+
+        <ellipse cx="700" cy="110"
+                 rx="310" ry="190"
+                 fill="url(#light)"/>
+
+        <g class="stars">
+
+            <g fill="none"
+               stroke="#a1a1aa"
+               stroke-width=".7"
+               opacity=".23">
+
+                <path d="M-15 59L36 18L104 29L161 8L214 25"/>
+                <path d="M104 29L129 56L183 37"/>
+                <path d="M351 24L414 48L477 17L532 54L590 29"/>
+                <path d="M414 48L455 83L532 54"/>
+                <path d="M749 20L810 43L865 15L920 35"/>
+
+            </g>
+
+            <g fill="#a1a1aa">
+
+                <circle cx="36" cy="18" r="1.5"/>
+                <circle cx="104" cy="29" r="1.8"/>
+                <circle cx="161" cy="8" r="1.3"/>
+                <circle cx="214" cy="25" r="1.5"/>
+
+                <circle cx="351" cy="24" r="1.5"/>
+                <circle cx="414" cy="48" r="1.7"/>
+                <circle cx="477" cy="17" r="1.5"/>
+                <circle cx="532" cy="54" r="1.7"/>
+                <circle cx="590" cy="29" r="1.4"/>
+
+                <circle cx="749" cy="20" r="1.5"/>
+                <circle cx="810" cy="43" r="1.7"/>
+                <circle cx="865" cy="15" r="1.5"/>
+
+            </g>
+
+        </g>
+
+        <g class="stars-alt"
+           fill="none"
+           stroke="#71717a"
+           stroke-width=".8"
+           opacity=".4">
+
+            <path d="M-10 178L51 199L111 177L166 208L231 184"/>
+            <path d="M386 212L450 178L509 198L557 176L621 206"/>
+            <path d="M743 213L805 180L862 197L917 163"/>
+
+        </g>
+
+        <g class="twinkle" fill="#f4f4f5">
+            <circle cx="111" cy="177" r="1.8"/>
+            <circle cx="455" cy="83" r="1.6"/>
+            <circle cx="805" cy="180" r="1.8"/>
+            <circle cx="477" cy="17" r="1.7"/>
+        </g>
+
+        <g class="twinkle-alt" fill="#a1a1aa">
+            <circle cx="307" cy="54" r="1.5"/>
+            <circle cx="386" cy="212" r="1.6"/>
+            <circle cx="509" cy="198" r="1.4"/>
+            <circle cx="860" cy="79" r="1.7"/>
+        </g>
+
+        <!-- Status badge -->
+
+        <rect x="44" y="32"
+              width="222" height="28" rx="9"
+              fill="#121215"
+              stroke="#3f3f46"/>
+
+        <circle cx="60" cy="46" r="3"
+                fill="#f4f4f5"
+                class="twinkle"/>
+
+        <text x="72" y="50"
+              fill="#a1a1aa"
+              font-size="11"
+              letter-spacing="1.1"
+              class="mono">AVATOCH.DEV • WINDOWS X64</text>
+
+        <!-- Typography -->
+
+        <text x="42" y="124"
+              fill="#f4f4f5"
+              font-size="62"
+              font-weight="700"
+              letter-spacing="-3"
+              class="sans">ToCut</text>
+
+        <text x="45" y="157"
+              fill="#a1a1aa"
+              font-size="17"
+              class="sans">Instant Replay &amp; Screen Capture for Windows 11</text>
+
+        <text x="45" y="188"
+              fill="#71717a"
+              font-size="11"
+              letter-spacing="1.5"
+              class="mono">NVIDIA NVENC / H.264 / HEVC / AV1</text>
+
+        <!-- Floating replay HUD -->
+        <g class="dock">
+            <rect x="589" y="27" width="230" height="28" rx="14" fill="#121215" stroke="#3f3f46"/>
+            <circle class="live" cx="608" cy="41" r="4" fill="#9de7cb"/>
+            <text x="621" y="45" class="mono" font-size="11" letter-spacing="1" fill="#e4e4e7">REPLAY ACTIVE</text>
+            <path d="M732 35V47" stroke="#3f3f46"/>
+            <text x="749" y="45" class="mono" font-size="11" letter-spacing="1.6" fill="#a1a1aa">NVENC</text>
+
+            <rect x="555" y="63" width="298" height="60" rx="16" fill="#101013" stroke="#3f3f46"/>
+            <g fill="#24242a" stroke="#37373e">
+                <rect x="565" y="71" width="64" height="31" rx="6"/>
+                <rect x="636" y="71" width="64" height="31" rx="6"/>
+                <rect x="707" y="71" width="64" height="31" rx="6"/>
+                <rect x="778" y="71" width="65" height="31" rx="6"/>
+            </g>
+            <path fill="#52525b" d="M568 97L583 84L595 92L610 79L626 97Z M639 97L652 87L661 91L680 76L697 97Z M710 97L727 77L740 90L749 84L768 97Z M781 97L794 83L808 91L826 78L840 97Z"/>
+            <path fill="#3f3f46" d="M568 97L590 89L605 97H568 M639 97L670 89L697 97Z M710 97L740 88L768 97Z M781 97L805 87L840 97Z"/>
+            <g fill="#e4e4e7">
+                <circle cx="595" cy="80" r="2"/><circle cx="655" cy="80" r="2"/>
+                <circle cx="755" cy="80" r="2"/><circle cx="810" cy="80" r="2"/>
+            </g>
+            <path d="M568 112H840" stroke="url(#wave)" stroke-width="2" stroke-linecap="round"/>
+            <g class="seek">
+                <path d="M826 70V113" stroke="#f4f4f5" stroke-width="1.5"/>
+                <circle cx="826" cy="112" r="3.5" fill="#f4f4f5"/>
+            </g>
+            <rect x="606" y="131" width="196" height="42" rx="21" fill="#141417" stroke="#3f3f46"/>
+            <circle cx="633" cy="152" r="9" stroke="#d4d4d8" fill="none"/>
+            <circle cx="633" cy="152" r="5" fill="#f4f4f5"/>
+            <g fill="none" stroke="#d4d4d8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6">
+                <path d="M663 146H667L669 143H676L678 146H682V160H663Z"/>
+                <circle cx="672.5" cy="153" r="4"/>
+                <path d="M719 145V151H725 M719 151A9 9 0 1 1 720 157 M728 147V152L732 154"/>
+            </g>
+            <path d="M699 144V160" stroke="#3f3f46"/>
+            <text x="748" y="156" font-size="13" class="mono" fill="#f4f4f5">-30s</text>
+        </g>
+
+        <text x="555" y="198"
+              fill="#71717a"
+              font-size="10"
+              letter-spacing="1.5"
+              class="mono">05 / INSTANT REPLAY</text>
+
+        <path d="M800 194H853" stroke="#52525b"/>
+
+    </g>
+
+    <rect x="1" y="1"
+          width="898" height="218" rx="24"
+          fill="none"
+          stroke="url(#edge)"
+          stroke-width="1.2"/>
+
+</svg>

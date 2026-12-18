@@ -2,7 +2,9 @@
 
 [English](./README.md) | **Русский**
 
-# ToCut
+<img src="./assets/hero.svg" width="900" alt="ToCut - мгновенный откат и захват экрана в Windows 11">
+
+<br>
 
 [**Скачать ZIP**](https://github.com/AvaToch/ToCut/releases/latest/download/ToCut-Portable-x64.zip) · [**Последний релиз**](https://github.com/AvaToch/ToCut/releases/latest) · [**Сообщить об ошибке**](https://github.com/AvaToch/ToCut/issues)
 
@@ -11,6 +13,8 @@
 </div>
 
 ---
+
+# ToCut
 
 Сохраняйте последние секунды игры, даже если момент уже прошёл. В плавающей панели ToCut можно записать всю сессию, сделать PNG-скриншот и посмотреть клип.
 
